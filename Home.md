@@ -2,4 +2,5 @@
 
 ## Monthly Meetings
 
-* [January 2016](./agenda-2016-01-27)
+* [January 2016](./agenda-2016-01)
+* [February 2016](./agenda-2016-02)
